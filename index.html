@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Library System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            📚 Virtual Library System
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Books</a></li>
+                <li><a href="#">Reserve</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Search for a Book</h2>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Enter book title or author">
+                <button onclick="searchBook()">Search</button>
+            </div>
+        </section>
+
+        <section class="books-section">
+            <h2>Available Books</h2>
+            <ul id="bookList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 Virtual Library | All Rights Reserved
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
